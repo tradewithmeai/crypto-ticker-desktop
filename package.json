@@ -2,6 +2,10 @@
   "name": "crypto-ticker-desktop",
   "version": "0.1.0",
   "description": "Concentric Crypto Ticker Desktop Application",
+  "author": {
+    "name": "SolvX",
+    "email": "deploy@solvx.uk"
+  },
   "main": "./out/main/index.js",
   "scripts": {
     "dev": "electron-vite dev",
